@@ -1,0 +1,28 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html,
+body {
+height: 100%;
+width: 100%;
+background-color: black;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.box{
+    width: 400px;
+    height: 400px;
+    animation: bgc 5s infinite alternate;
+}
+
+@keyframes bgc {
+    from{
+background-color: rgb(25, 0, 255);
+    }
+    to{
+background-color: rgb(72, 255, 0);
+    }
+}
